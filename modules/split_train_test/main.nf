@@ -10,6 +10,9 @@ process SPLIT_TRAIN_TEST {
         data: Path
     )
 
+    stage:
+    stageAs file("${moduleDir}/resources/usr/bin/split-train-test.py"), 'split-train-test.py'
+
     output:
     record(
         dataset_name: dataset_name,
@@ -20,6 +23,6 @@ process SPLIT_TRAIN_TEST {
 
     script:
     """
-    split-train-test.py --data ${data}
+    python3 split-train-test.py --data ${data}
     """
 }

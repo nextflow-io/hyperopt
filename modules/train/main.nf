@@ -11,6 +11,9 @@ process TRAIN {
         model_type: String
     )
 
+    stage:
+    stageAs file("${moduleDir}/resources/usr/bin/train.py"), 'train.py'
+
     output:
     record(
         dataset_name: dataset_name,
@@ -21,7 +24,7 @@ process TRAIN {
 
     script:
     """
-    train.py \
+    python3 train.py \
         --data       ${data} \
         --meta       ${meta} \
         --scaler     standard \

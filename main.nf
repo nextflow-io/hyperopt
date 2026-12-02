@@ -1,6 +1,5 @@
 #!/usr/bin/env nextflow
 
-nextflow.enable.moduleBinaries = true
 nextflow.enable.types = true
 
 include { FETCH_DATASET } from './modules/fetch_dataset'
