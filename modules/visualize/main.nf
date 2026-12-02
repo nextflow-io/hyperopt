@@ -10,6 +10,9 @@ process VISUALIZE {
         data: Path
     )
 
+    stage:
+    stageAs file("${moduleDir}/bin/visualize.py"), 'visualize.py'
+
     output:
     record(
         dataset_name: dataset_name,
@@ -20,7 +23,7 @@ process VISUALIZE {
 
     script:
     """
-    visualize.py \
+    python3 visualize.py \
         --data    ${data} \
         --meta    ${meta} \
         --outfile `basename ${data} .txt`.png

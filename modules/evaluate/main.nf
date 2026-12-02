@@ -12,6 +12,9 @@ process EVALUATE {
         meta: Path
     )
 
+    stage:
+    stageAs file("${moduleDir}/bin/evaluate.py"), 'evaluate.py'
+
     output:
     record(
         model_type: model_type,
@@ -22,7 +25,7 @@ process EVALUATE {
 
     script:
     """
-    evaluate.py \
+    python3 evaluate.py \
         --model ${model} \
         --data  ${data} \
         --meta  ${meta} \
