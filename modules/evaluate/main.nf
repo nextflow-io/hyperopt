@@ -2,6 +2,7 @@ nextflow.enable.types = true
 
 process EVALUATE {
     tag "${dataset_name}/${model_type}"
+    conda "${moduleDir}/environment.yml"
 
     input:
     record(

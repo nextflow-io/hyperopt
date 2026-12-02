@@ -2,6 +2,7 @@ nextflow.enable.types = true
 
 process VISUALIZE {
     tag data.name
+    conda "${moduleDir}/environment.yml"
 
     input:
     record(
