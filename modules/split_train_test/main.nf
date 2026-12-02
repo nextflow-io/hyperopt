@@ -2,6 +2,7 @@ nextflow.enable.types = true
 
 process SPLIT_TRAIN_TEST {
     tag dataset_name
+    conda "${moduleDir}/environment.yml"
 
     input:
     record(

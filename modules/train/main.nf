@@ -2,6 +2,7 @@ nextflow.enable.types = true
 
 process TRAIN {
     tag "${dataset_name}/${model_type}"
+    conda "${moduleDir}/environment.yml"
 
     input:
     record(

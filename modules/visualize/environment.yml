@@ -1,0 +1,7 @@
+channels:
+  - defaults
+dependencies:
+  - python=3.14
+  - matplotlib=3.11.0
+  - pandas=3.0.3
+  - umap-learn=0.5.11

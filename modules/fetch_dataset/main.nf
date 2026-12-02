@@ -2,6 +2,7 @@ nextflow.enable.types = true
 
 process FETCH_DATASET {
     tag dataset_name
+    conda "${moduleDir}/environment.yml"
 
     input:
     dataset_name: String
