@@ -12,7 +12,7 @@ process TRAIN {
     )
 
     stage:
-    stageAs file("${moduleDir}/resources/usr/bin/train.py"), 'train.py'
+    stageAs file("${moduleDir}/bin/train.py"), 'train.py'
 
     output:
     record(

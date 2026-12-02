@@ -11,7 +11,7 @@ process VISUALIZE {
     )
 
     stage:
-    stageAs file("${moduleDir}/resources/usr/bin/visualize.py"), 'visualize.py'
+    stageAs file("${moduleDir}/bin/visualize.py"), 'visualize.py'
 
     output:
     record(

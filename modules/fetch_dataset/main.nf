@@ -7,7 +7,7 @@ process FETCH_DATASET {
     dataset_name: String
 
     stage:
-    stageAs file("${moduleDir}/resources/usr/bin/fetch-dataset.py"), 'fetch-dataset.py'
+    stageAs file("${moduleDir}/bin/fetch-dataset.py"), 'fetch-dataset.py'
 
     output:
     record(

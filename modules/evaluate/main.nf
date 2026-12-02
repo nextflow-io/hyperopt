@@ -13,7 +13,7 @@ process EVALUATE {
     )
 
     stage:
-    stageAs file("${moduleDir}/resources/usr/bin/evaluate.py"), 'evaluate.py'
+    stageAs file("${moduleDir}/bin/evaluate.py"), 'evaluate.py'
 
     output:
     record(

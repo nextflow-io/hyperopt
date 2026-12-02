@@ -11,7 +11,7 @@ process SPLIT_TRAIN_TEST {
     )
 
     stage:
-    stageAs file("${moduleDir}/resources/usr/bin/split-train-test.py"), 'split-train-test.py'
+    stageAs file("${moduleDir}/bin/split-train-test.py"), 'split-train-test.py'
 
     output:
     record(
